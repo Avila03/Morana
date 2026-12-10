@@ -37,7 +37,7 @@ body.modal-open { position: fixed; top: var(--locked-scroll,0px); left: 0; right
 .hero :focus-visible { outline-color: var(--slate); }
 .service-stage :focus-visible, .site-footer :focus-visible, .about-section :focus-visible { outline-color: #d7d7d6; }
 .hero-visual { height: 500px; clip-path: polygon(0 0,calc(100% - 34px) 0,100% 34px,100% 100%,0 100%); }
-.hero-photo { filter: grayscale(.65) saturate(.4) brightness(.83) contrast(1.06); object-position: 48% center; transition: transform 1s var(--ease-out); }
+.hero-photo { filter: none; object-position: 50% center; transition: transform 1s var(--ease-out); }
 .photo-shade { background: linear-gradient(155deg,#516d7940 0%,#29383e12 40%,#1d2c35b3 100%); }
 .hero-visual::after { content: ''; position: absolute; inset: 18px 18px 76px; border: 1px solid #d7d7d64d; pointer-events: none; }
 .photo-top { inset: 34px 33px auto; z-index: 1; }

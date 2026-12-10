@@ -49,7 +49,7 @@ dist/
   configurar-contato.php  Página HTTPS para ativar a caixa comercial
   contact-setup-key.php   Impressão digital e validade do código de uso único
   vendor/phpmailer/    Biblioteca e licença para SMTP
-  assets/          Marca, fotografia, fontes e licença da tipografia
+  assets/          Marca, imagens, fontes e licença da tipografia
 AGENTS.md          Orientações para continuar o desenvolvimento
 docs/LOCAWEB.md    Instruções de publicação e teste de recebimento
 scripts/package_locaweb.py  Gera o ZIP de upload
@@ -70,7 +70,7 @@ tests/            Testes sem envio real de e-mail
 | Tipografia do site | Montserrat, servida localmente |
 | Logotipo | Arquivos originais da marca, preservando seu desenho e tipografia |
 
-Fotografia arquitetônica ilustrativa de Sean Pollock / Unsplash, identificador `photo-1486406146926-c627a92ad1ab`. A imagem não representa as instalações da empresa. Montserrat é distribuída sob a SIL Open Font License; a licença acompanha os arquivos em `dist/assets/Montserrat-LICENSE.txt`.
+A abertura usa `dist/assets/morana-perspectiva.webp`, uma composição conceitual de metal e vidro criada com inteligência artificial para a Morana, seguindo a paleta da marca. Não representa instalações ou resultados da empresa. Consulte o [briefing e o prompt da imagem](docs/IMAGEM-ABERTURA.md). A fotografia anterior, de Sean Pollock / Unsplash (`photo-1486406146926-c627a92ad1ab`), permanece arquivada em `dist/assets/arquitetura.jpg`, sem uso nas páginas. Montserrat é distribuída sob a SIL Open Font License; a licença acompanha os arquivos em `dist/assets/Montserrat-LICENSE.txt`.
 
 Os pesos 300, 400, 500 e 600 da Montserrat são servidos em WOFF2, com redução de aproximadamente 66% no tamanho desses quatro arquivos em relação aos TTF originais. Os TTF e a licença foram preservados. A conversão usa fontTools com Brotli apenas no desenvolvimento; a hospedagem não precisa dessas ferramentas.
 

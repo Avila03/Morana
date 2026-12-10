@@ -60,7 +60,8 @@ def render(service, home):
     for anchor in ['sobre', 'solucoes', 'metodo']:
         shell = shell.replace('href="#'+anchor+'"', 'href="../../#'+anchor+'"')
     tail = '<footer' + home.split('<footer', 1)[1]
-    tail = tail.replace('<p class="photo-credit">Fotografia arquitetônica ilustrativa: Sean Pollock / Unsplash. Não representa as instalações da empresa.</p>', '')
+    # O crédito da imagem de abertura pertence apenas à página inicial.
+    tail = re.sub(r'<p class="photo-credit">[^<]*</p>', '', tail)
     esc = html.escape
     signals = ''.join('<li>'+esc(item)+'</li>' for item in service['signals'])
     work = ''.join('<article><h3>'+esc(label)+'</h3><p>'+esc(text)+'</p></article>' for label,text in service['work'])
